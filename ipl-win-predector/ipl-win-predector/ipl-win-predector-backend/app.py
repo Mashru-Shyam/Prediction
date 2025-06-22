@@ -5,9 +5,9 @@ import pandas as pd
 import pickle
 from flask_cors import CORS
 
-team_perfo = pd.read_csv(r"D:\Shyam Mashru\Projects Main\Prediction\IPL_TeamPerformance.csv")
-player_perfo = pd.read_csv(r"D:\Shyam Mashru\Projects Main\Prediction\IPL_PlayerPerformance.csv")
-head_to_head1 = pd.read_csv(r"D:\Shyam Mashru\Projects Main\Prediction\IPL_HeadToHead.csv")
+team_perfo = pd.read_csv(r"D:\Shyam_Mashru\Projects\Prediction\IPL_TeamPerformance.csv")
+player_perfo = pd.read_csv(r"D:\Shyam_Mashru\Projects\Prediction\IPL_PlayerPerformance.csv")
+head_to_head1 = pd.read_csv(r"D:\Shyam_Mashru\Projects\Prediction\IPL_HeadToHead.csv")
 pipe = pickle.load(open('pipe1.pkl','rb'))
 pipe2 = pickle.load(open('pipe2.pkl','rb'))
 
